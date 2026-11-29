@@ -1,282 +1,256 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop quality seeds, fertilizers, farm tools and crop protection products at AgroFarm.">
     <title>Products - AgroFarm</title>
     <link rel="stylesheet" href="Product.css">
-    <Script src="Product.js"></Script>
+    <script src="Product.js" defer></script>
 </head>
 <body>
-
-    <!-- NAVBAR -->
+    <!-- NAVBAR: existing AgroFarm navigation retained -->
     <nav class="navbar">
         <div class="logo">🌱 AgroFarm</div>
-
         <div class="nav-links">
             <a href="index.html">Home</a>
             <a href="Aboutus.html">About Us</a>
             <a href="OurServices.html">Our Services</a>
             <a href="Product.html" class="active">Product</a>
+            <a href="cart.html" class="cart-link">🛒 Cart</a>
         </div>
-
         <a href="#contact" class="contact-btn">Contact Us</a>
     </nav>
+
     <section class="product-hero">
         <div class="hero-content">
             <h1>Our <span>Products</span></h1>
             <p>Premium Agricultural Products for Maximum Yield</p>
         </div>
     </section>
-    <section class="product-intro">
 
+    <section class="product-intro">
         <div>
             <span class="small-title">OUR PRODUCTS</span>
             <h2>Quality Products.<br>Better Harvests.</h2>
-            <p>
-                Discover our range of high-quality seeds,
-                fertilizers, farm tools and crop protection products.
-            </p>
+            <p>Discover our range of high-quality seeds, fertilizers, farm tools and crop protection products.</p>
         </div>
-
         <div class="quality-box">
             <p>✅ Trusted Quality</p>
             <p>✅ Great Value</p>
             <p>✅ Farmer Approved</p>
         </div>
-
     </section>
 
-    <!-- PRODUCTS GRID -->
-    <section class="products-grid">
+    <!-- PRODUCT SEARCH, FILTER AND SORT -->
+    <section class="shop-tools" aria-label="Find products">
+        <div class="search-wrap">
+            <label class="sr-only" for="productSearch">Search products</label>
+            <input id="productSearch" type="search" placeholder="Search products..." autocomplete="off">
+        </div>
+        <label class="sr-only" for="categoryFilter">Filter by category</label>
+        <select id="categoryFilter">
+            <option value="all">All categories</option>
+            <option value="seeds">Seeds</option>
+            <option value="fertilizers">Fertilizers</option>
+            <option value="equipment">Farm Equipment</option>
+            <option value="protection">Crop Protection</option>
+        </select>
+        <label class="sr-only" for="priceSort">Sort products</label>
+        <select id="priceSort">
+            <option value="default">Sort: Featured</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+        </select>
+    </section>
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076" alt="Maize seeds">
+    <p class="results-count" id="resultsCount" aria-live="polite">Showing 6 products</p>
+
+    <!-- EXISTING SIX PRODUCTS RETAINED; descriptions, ratings and categories added -->
+    <section class="products-grid" id="productsGrid">
+        <article class="product-card" data-category="seeds" data-price="15000">
+            <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076" alt="Hybrid maize seeds">
             <div class="product-info">
+                <span class="product-category">Seeds</span>
                 <h3>Hybrid Maize Seeds</h3>
+                <p class="product-description">Quality maize seeds selected to support strong crop growth and productive harvests.</p>
+                <p class="rating">✓ AgroFarm product selection</p>
                 <p class="price">₦15,000</p>
-              <div class="quantity-control">
-
-    <button type="button" onclick="changeProductQuantity(this, -1)">−</button>
-
-    <span class="product-quantity">1</span>
-
-    <button type="button" onclick="changeProductQuantity(this, 1)">+</button>
-
-</div>
-
-<button class="cart-btn" onclick="addToCart(this)">
-    🛒 Add to Cart
-</button>
+                <div class="quantity-control" aria-label="Choose quantity">
+                    <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button>
+                    <span class="product-quantity" aria-live="polite">1</span>
+                    <button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+                </div>
+                <div class="product-actions">
+                    <button class="details-btn" type="button">View Details</button>
+                    <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                </div>
             </div>
-        </div>
+        </article>
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b" alt="Fertilizer">
+        <article class="product-card" data-category="fertilizers" data-price="25000">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b" alt="NPK fertilizer">
             <div class="product-info">
+                <span class="product-category">Fertilizers</span>
                 <h3>NPK Fertilizer (50kg)</h3>
+                <p class="product-description">A balanced fertilizer option to help provide crops with essential plant nutrients.</p>
+                <p class="rating">✓ AgroFarm product selection</p>
                 <p class="price">₦25,000</p>
-              <div class="quantity-control">
-
-    <button type="button" onclick="changeProductQuantity(this, -1)">−</button>
-
-    <span class="product-quantity">1</span>
-
-    <button type="button" onclick="changeProductQuantity(this, 1)">+</button>
-
-</div>
-
-<button class="cart-btn" onclick="addToCart(this)">
-    🛒 Add to Cart
-</button>
+                <div class="quantity-control">
+                    <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button>
+                    <span class="product-quantity" aria-live="polite">1</span>
+                    <button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+                </div>
+                <div class="product-actions">
+                    <button class="details-btn" type="button">View Details</button>
+                    <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                </div>
             </div>
-        </div>
+        </article>
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1563207153-f403bf289096" alt="Farm sprayer">
+        <article class="product-card" data-category="equipment" data-price="18500">
+            <img src="https://images.unsplash.com/photo-1563207153-f403bf289096" alt="Knapsack farm sprayer">
             <div class="product-info">
+                <span class="product-category">Farm Equipment</span>
                 <h3>Knapsack Sprayer</h3>
+                <p class="product-description">A practical farm sprayer for applying suitable crop-care solutions across your farm.</p>
+                <p class="rating">✓ AgroFarm product selection</p>
                 <p class="price">₦18,500</p>
-              <div class="quantity-control">
-
-    <button type="button" onclick="changeProductQuantity(this, -1)">−</button>
-
-    <span class="product-quantity">1</span>
-
-    <button type="button" onclick="changeProductQuantity(this, 1)">+</button>
-
-</div>
-
-<button class="cart-btn" onclick="addToCart(this)">
-    🛒 Add to Cart
-</button>
+                <div class="quantity-control">
+                    <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button>
+                    <span class="product-quantity" aria-live="polite">1</span>
+                    <button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+                </div>
+                <div class="product-actions">
+                    <button class="details-btn" type="button">View Details</button>
+                    <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                </div>
             </div>
-        </div>
+        </article>
 
-        <div class="product-card">
+        <article class="product-card" data-category="equipment" data-price="8000">
             <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433" alt="Farm hoe">
             <div class="product-info">
+                <span class="product-category">Farm Equipment</span>
                 <h3>Farm Hoe</h3>
+                <p class="product-description">A dependable hand tool for everyday soil preparation, weeding and general farm work.</p>
+                <p class="rating">✓ AgroFarm product selection</p>
                 <p class="price">₦8,000</p>
-               <div class="quantity-control">
-
-    <button type="button" onclick="changeProductQuantity(this, -1)">−</button>
-
-    <span class="product-quantity">1</span>
-
-    <button type="button" onclick="changeProductQuantity(this, 1)">+</button>
-
-</div>
-
-<button class="cart-btn" onclick="addToCart(this)">
-    🛒 Add to Cart
-</button>
+                <div class="quantity-control">
+                    <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button>
+                    <span class="product-quantity" aria-live="polite">1</span>
+                    <button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+                </div>
+                <div class="product-actions">
+                    <button class="details-btn" type="button">View Details</button>
+                    <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                </div>
             </div>
-        </div>
+        </article>
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1615485925763-86786288908a" alt="Crop protection">
+        <article class="product-card" data-category="protection" data-price="12000">
+            <img src="https://images.unsplash.com/photo-1615485925763-86786288908a" alt="Crop protection spray">
             <div class="product-info">
+                <span class="product-category">Crop Protection</span>
                 <h3>Crop Protection Spray</h3>
+                <p class="product-description">A crop-care product for helping protect plants when used according to its label instructions.</p>
+                <p class="rating">✓ AgroFarm product selection</p>
                 <p class="price">₦12,000</p>
-<div class="quantity-control">
-
-    <button type="button" onclick="changeProductQuantity(this, -1)">−</button>
-
-    <span class="product-quantity">1</span>
-
-    <button type="button" onclick="changeProductQuantity(this, 1)">+</button>
-
-</div>
-
-<button class="cart-btn" onclick="addToCart(this)">
-    🛒 Add to Cart
-</button>
+                <div class="quantity-control">
+                    <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button>
+                    <span class="product-quantity" aria-live="polite">1</span>
+                    <button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+                </div>
+                <div class="product-actions">
+                    <button class="details-btn" type="button">View Details</button>
+                    <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                </div>
             </div>
-        </div>
+        </article>
 
-        <div class="product-card">
-            <img src="/intro-section-with-dropdown-navigation-main/Download AI generated old watering can with flowers_ for free.jpg" alt="Watering can">
+        <article class="product-card" data-category="equipment" data-price="6500">
+            <img src="/Download AI generated old watering can with flowers_ for free.jpg" alt="Watering can">
             <div class="product-info">
+                <span class="product-category">Farm Equipment</span>
                 <h3>Watering Can</h3>
+                <p class="product-description">A simple watering tool for distributing water to garden beds, seedlings and plants.</p>
+                <p class="rating">✓ AgroFarm product selection</p>
                 <p class="price">₦6,500</p>
-                <!-- PRODUCT QUANTITY COUNTER -->
-<div class="quantity-control">
-
-    <button type="button" onclick="changeProductQuantity(this, -1)">
-        −
-    </button>
-
-    <span class="product-quantity">1</span>
-
-    <button type="button" onclick="changeProductQuantity(this, 1)">
-        +
-    </button>
-
-</div>
-
-<!-- ADD TO CART BUTTON -->
-<button class="cart-btn" onclick="addToCart(this)">]
-    🛒 Add to Cart
-</button>
+                <div class="quantity-control">
+                    <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button>
+                    <span class="product-quantity" aria-live="polite">1</span>
+                    <button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+                </div>
+                <div class="product-actions">
+                    <button class="details-btn" type="button">View Details</button>
+                    <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                </div>
             </div>
-        </div>
-
+        </article>
     </section>
 
-    <!-- FOOTER -->
-    <footer id="contact">
+    <p class="no-products" id="noProducts" hidden>No products match your search. Try another keyword or category.</p>
 
+    <!-- FOOTER: existing AgroFarm footer retained -->
+    <footer id="contact">
         <div class="footer-brand">
             <h2>🌱 AgroFarm</h2>
             <p>Grow More. Live Better.</p>
         </div>
-
         <div>
             <h3>Quick Links</h3>
             <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="services.html">Our Services</a>
-            <a href="product.html">Product</a>
+            <a href="Aboutus.html">About Us</a>
+            <a href="OurServices.html">Our Services</a>
+            <a href="Product.html">Product</a>
         </div>
-
         <div>
             <h3>Contact Us</h3>
             <p>☎ +234 810 123 4567</p>
             <p>✉ info@agrofarm.com</p>
             <p>📍 Nigeria</p>
         </div>
-
         <div>
             <h3>Follow Us</h3>
             <p>Facebook · Instagram · X</p>
         </div>
-
-        <div class="copyright">
-            © 2026 AgroFarm. All Rights Reserved.
-        </div>
-
+        <div class="copyright">© 2026 AgroFarm. All Rights Reserved.</div>
     </footer>
 
-  
-<!-- ================= AGROFARM CART MODAL ================= -->
-
-<div class="cart-modal" id="cartModal">
-
-    <div class="cart-modal-content">
-
-        <button class="modal-close" onclick="closeCartModal()">
-            &times;
-        </button>
-
-        <div class="modal-icon">
-            ✓
+    <!-- ADD-TO-CART CONFIRMATION -->
+    <div class="cart-modal" id="cartModal" aria-hidden="true">
+        <div class="cart-modal-content" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle">
+            <button class="modal-close" id="closeCartModal" type="button" aria-label="Close">&times;</button>
+            <div class="modal-icon">✓</div>
+            <span class="modal-label">AGROFARM SHOPPING</span>
+            <h2 id="cartModalTitle">Added to Your Cart!</h2>
+            <p class="modal-description">Your product has been added to your shopping cart.</p>
+            <div class="modal-product-box">
+                <span>Product added</span>
+                <strong id="modalProduct">Product Name</strong>
+            </div>
+            <p class="modal-total">Total items in cart: <strong id="modalCount">0</strong></p>
+            <div class="modal-buttons">
+                <button class="continue-btn" id="continueShopping" type="button">Continue Shopping</button>
+                <a href="cart.html" class="view-cart-btn">View My Cart →</a>
+            </div>
+            <p class="modal-footer-text">Thank you for shopping with AgroFarm 🌱</p>
         </div>
-
-        <span class="modal-label">AGROFARM SHOPPING</span>
-
-        <h2>Added to Your Cart!</h2>
-
-        <p class="modal-description">
-            Your product has been successfully added
-            to your shopping cart.
-        </p>
-
-        <div class="modal-product-box">
-
-            <span>Product added</span>
-
-            <strong id="modalProduct">Product Name</strong>
-
-        </div>
-
-        <p class="modal-total">
-            Total items in cart:
-            <strong id="modalCount">0</strong>
-        </p>
-
-        <div class="modal-buttons">
-
-            <button class="continue-btn" onclick="closeCartModal()">
-                Continue Shopping
-            </button>
-
-            <a href="cart.html" class="view-cart-btn">
-                View My Cart →
-            </a>
-
-        </div>
-
-        <p class="modal-footer-text">
-            Thank you for shopping with AgroFarm 🌱
-        </p>
-
     </div>
 
-</div>
-
-    </script>
-
+    <!-- PRODUCT DETAILS -->
+    <div class="details-modal" id="detailsModal" aria-hidden="true">
+        <div class="details-modal-content" role="dialog" aria-modal="true" aria-labelledby="detailsTitle">
+            <button class="modal-close" id="closeDetailsModal" type="button" aria-label="Close">&times;</button>
+            <img id="detailsImage" src="" alt="">
+            <span class="product-category" id="detailsCategory"></span>
+            <h2 id="detailsTitle"></h2>
+            <p class="rating">✓ AgroFarm product selection</p>
+            <p id="detailsDescription"></p>
+            <strong class="details-price" id="detailsPrice"></strong>
+            <button class="cart-btn" id="detailsAddToCart" type="button">🛒 Add to Cart</button>
+        </div>
+    </div>
 </body>
 </html>
