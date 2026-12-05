@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | AgroFarm</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+<header>
+  <a href="index.html" class="logo">🌱 AgroFarm</a>
+  <a href="index.html" class="back-home">Back to Home</a>
+</header>
+
+<main class="auth-container">
+
+  <div class="auth-card">
+
+    <div class="brand">
+      <span>🌱</span>
+      <h1>AgroFarm</h1>
+    </div>
+
+    <h2>Create Your Account</h2>
+    <p class="subtitle">Join AgroFarm and start shopping.</p>
+
+    <form id="signupForm">
+
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname"
+        placeholder="Enter your full name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email"
+        placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone"
+        placeholder="Enter your phone number" required>
+
+      <label for="password">Password</label>
+      <div class="password-box">
+        <input type="password" id="password"
+          placeholder="Create a password" minlength="8" required>
+        <button type="button" id="togglePassword">Show</button>
+      </div>
+
+      <label for="confirmPassword">Confirm Password</label>
+      <input type="password" id="confirmPassword"
+        placeholder="Confirm your password" required>
+
+      <p id="message"></p>
+
+      <button type="submit" class="auth-button">
+        Create Account
+      </button>
+
+    </form>
+
+    <p class="switch">
+      Already have an account?
+      <a href="login.html">Login</a>
+    </p>
+
+  </div>
+
+</main>
+
+<script type="module" src="signup.js"></script>
+</body>
+</html>

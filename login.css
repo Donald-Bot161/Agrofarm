@@ -1,0 +1,178 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8f2;
+  color: #222;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #247b36;
+  text-decoration: none;
+}
+
+.back-home {
+  color: #247b36;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-container {
+  min-height: 88vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 15px;
+}
+
+.auth-card {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.brand {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.brand span {
+  font-size: 35px;
+}
+
+.brand h1 {
+  color: #247b36;
+  font-size: 25px;
+}
+
+.auth-card h2 {
+  text-align: center;
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 9px;
+  margin-top: 18px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+  font-size: 15px;
+}
+
+input:focus {
+  border-color: #247b36;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box input {
+  padding-right: 65px;
+}
+
+.password-box button {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: #247b36;
+  cursor: pointer;
+}
+
+.forgot {
+  text-align: right;
+  margin: 14px 0;
+}
+
+.forgot button {
+  background: none;
+  border: none;
+  color: #247b36;
+  cursor: pointer;
+}
+
+.auth-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 7px;
+  background: #247b36;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-button:hover {
+  background: #195c28;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.switch a {
+  color: #247b36;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.terms {
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+  margin-top: 25px;
+}
+
+#message {
+  font-size: 14px;
+  margin-top: 12px;
+  color: #c0392b;
+}
+
+@media(max-width: 480px) {
+  .auth-card {
+    padding: 28px 22px;
+  }
+
+  header {
+    padding: 18px 5%;
+  }
+}

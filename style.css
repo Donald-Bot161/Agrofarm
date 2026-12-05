@@ -43,6 +43,23 @@ a {
     font-weight: 700;
     transition: .3s;
 }
+.login-btn,
+.signup-btn {
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-btn {
+    background: white;
+    color: #168b24 !important;
+}
+
+.signup-btn {
+    background: #168b24;
+    color: white !important;
+}
 
 .nav-links a:hover {
     border-bottom: 2px solid white;

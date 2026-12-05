@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | AgroFarm</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      🌱 AgroFarm
+    </a>
+    <a href="index.html" class="back-home">Back to Home</a>
+  </header>
+
+  <main class="auth-container">
+
+    <div class="auth-card">
+
+      <div class="brand">
+        <span>🌱</span>
+        <h1>AgroFarm</h1>
+      </div>
+
+      <h2>Welcome Back!</h2>
+      <p class="subtitle">Login to continue shopping with us.</p>
+
+      <form id="loginForm">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email"
+          placeholder="Enter your email" required>
+
+        <label for="password">Password</label>
+
+        <div class="password-box">
+          <input type="password" id="password"
+            placeholder="Enter your password" required>
+          <button type="button" id="togglePassword">Show</button>
+        </div>
+
+        <div class="forgot">
+          <button type="button" id="forgotPassword">
+            Forgot Password?
+          </button>
+        </div>
+
+        <p id="message"></p>
+
+        <button type="submit" class="auth-button">
+          Login
+        </button>
+
+      </form>
+
+      <p class="switch">
+        Don't have an account?
+        <a href="signup.html">Create Account</a>
+      </p>
+
+      <p class="terms">
+        By continuing, you agree to our website terms.
+      </p>
+
+    </div>
+
+  </main>
+
+  <script type="module" src="login.js"></script>
+</body>
+</html>
