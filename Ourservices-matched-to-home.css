@@ -11,34 +11,36 @@ body {
     background: #fff;
 }
 
-/* NAVBAR */
+/* NAVBAR - MATCHES HOME AND ABOUT */
 .navbar {
+    width: 100%;
+    min-height: 80px;
+    padding: 15px 4%;
     background: #ff4b00;
-    padding: 20px 5%;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
-
 .logo {
     color: white;
-    font-size: 23px;
-    font-weight: bold;
+    font-size: 25px;
+    font-weight: 800;
 }
 
 .nav-links {
     display: flex;
-    gap: 30px;
+    align-items: center;
+    gap: 35px;
 }
 
 .nav-links a {
     color: white;
     text-decoration: none;
     font-size: 15px;
-    font-weight: bold;
+    font-weight: 700;
+    transition: .3s;
 }
 
-.nav-links a:hover,
 .nav-links .active {
     color: #baff73;
 }
@@ -51,7 +53,37 @@ body {
     text-decoration: none;
     font-weight: bold;
 }
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
 
+.login-btn,
+.signup-btn {
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.login-btn {
+    background: white;
+    color: #168b24 !important;
+}
+
+.signup-btn {
+    background: #168b24;
+    color: white !important;
+}
+
+/* SAME HOVER EFFECT AS HOME AND ABOUT */
+.nav-links a:hover {
+    border-bottom: 2px solid white;
+    padding-bottom: 3px;
+    color: #baff73;
+}
 /* HERO */
 .services-hero {
     height: 280px;

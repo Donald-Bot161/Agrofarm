@@ -1,4 +1,5 @@
 
+/* GENERAL RESET */
 * {
     margin: 0;
     padding: 0;
@@ -10,15 +11,17 @@ body {
     background: #ffffff;
     color: #17251c;
 }
+
 a {
     text-decoration: none;
 }
+
+/* NAVBAR - MATCHES HOME PAGE style.css */
 .navbar {
-     width: 100%;
+    width: 100%;
     min-height: 80px;
     padding: 15px 4%;
     background: #70df35;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -26,13 +29,14 @@ a {
 
 .logo {
     color: white;
-    font-size: 23px;
-    font-weight: bold;
+    font-size: 25px;
+    font-weight: 800;
 }
 
 .nav-links {
     display: flex;
-    gap: 30px;
+    align-items: center;
+    gap: 35px;
 }
 
 .nav-links a {
@@ -42,12 +46,40 @@ a {
     transition: .3s;
 }
 
+/* LOGIN AND SIGNUP - SAME AS HOME PAGE */
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.login-btn,
+.signup-btn {
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.login-btn {
+    background: white;
+    color: #168b24 !important;
+}
+
+.signup-btn {
+    background: #168b24;
+    color: white !important;
+}
+
+/* SAME NAV LINK HOVER AS HOME PAGE */
 .nav-links a:hover {
     border-bottom: 2px solid white;
     padding-bottom: 3px;
     color: #baff73;
 }
 
+/* CONTACT BUTTON */
 .contact-btn {
     color: #e5ebe6;
     padding: 13px 25px;
@@ -56,11 +88,11 @@ a {
     font-weight: bold;
     transition: .3s;
 }
+
 .contact-btn:hover {
     background: #0d6818;
     color: #baff73;
 }
-
 
 /* HERO */
 .hero {
@@ -122,7 +154,8 @@ a {
 .intro-image {
     height: 320px;
     border-radius: 18px;
-    background: url("https://images.unsplash.com/photo-1500382017468-9049fed747ef")
+    background:
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef")
     center/cover;
 }
 
@@ -131,7 +164,6 @@ a {
     background: #168b24;
     color: white;
     padding: 12px 22px;
-    text-decoration: none;
     border-radius: 30px;
     font-size: 14px;
     font-weight: bold;
@@ -184,7 +216,8 @@ a {
 .story-image {
     height: 260px;
     border-radius: 18px;
-    background: url("https://images.unsplash.com/photo-1499529112087-3cb3b73cec95")
+    background:
+    url("https://images.unsplash.com/photo-1499529112087-3cb3b73cec95")
     center/cover;
 }
 
@@ -227,7 +260,6 @@ footer h3 {
 footer a {
     display: block;
     color: #ddd;
-    text-decoration: none;
     margin-bottom: 10px;
     font-size: 13px;
 }
@@ -254,17 +286,22 @@ footer p {
     text-align: center;
 }
 
-/* MOBILE RESPONSIVENESS */
+/* TABLET AND MOBILE */
 @media (max-width: 768px) {
 
     .navbar {
         flex-direction: column;
-        gap: 20px;
+        gap: 18px;
+        padding: 20px;
     }
 
     .nav-links {
-        gap: 15px;
+        gap: 18px;
         flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .auth-buttons {
         justify-content: center;
     }
 
@@ -300,6 +337,17 @@ footer p {
 
     footer {
         grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
     }
 }
 

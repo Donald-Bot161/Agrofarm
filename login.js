@@ -28,7 +28,7 @@ form.addEventListener("submit", async function (e) {
     message.style.color = "green";
     message.textContent = "Login successful!";
 
-    window.location.href = "index.html";
+    window.location.href = "Product.html";
 
   } catch (error) {
     message.style.color = "red";

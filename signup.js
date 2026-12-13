@@ -60,7 +60,7 @@ form.addEventListener("submit", async function(e) {
 
     message.textContent = "Account created successfully!";
 
-    window.location.href = "index.html";
+    window.location.href = "Product.html";
 
   } catch (error) {
     console.error("Registration error:", error);
